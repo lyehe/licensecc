@@ -2,11 +2,11 @@
 #   uv pip compile --python-version 3.13 --universal --generate-hashes doc/requirements.in --output-file doc/requirements.txt
 breathe>=5.1.0,<6
 cryptography>=50.0.2,<51
-myst-parser>=5.1.0,<6
+myst-parser>=5.2.0,<6
 sphinx>=9.2.0,<10
 sphinx-rtd-theme>=2,<4
 sphinx-sitemap>=2.6,<3
 # Keep the documentation HTTP client above the patched security floor.
 urllib3>=2.8.0,<3
 # Exclude the retired emSign trust roots from documentation HTTPS clients.
-certifi>=2026.10.19
+certifi>=2026.11.20
