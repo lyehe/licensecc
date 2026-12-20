@@ -67,7 +67,7 @@
   },
   "dependencies": {
     "@licensecc/licensing-domain": "file:../licensing-domain",
-    "@noble/hashes": "2.4.0"
+    "@noble/hashes": "2.5.0"
   },
   "scripts": {
     "build": "npm run typecheck",
